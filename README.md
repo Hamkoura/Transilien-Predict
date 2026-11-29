@@ -138,4 +138,4 @@ et l'évaluation du modèle (MAE, classement des mois, prédictions 2027).
 
 ## Statut du projet
 
-En cours
+FIN
